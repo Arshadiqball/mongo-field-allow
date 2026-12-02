@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "status",
+    "total",
+    "customerId"
+  ],
+  "used": [
+    "status",
+    "total"
+  ]
+}
